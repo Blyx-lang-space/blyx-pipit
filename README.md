@@ -6,6 +6,9 @@ Plan the next CLI batch from child exit codes and a failure allowance. This Blyx
 
 A batch script can erase an earlier error when the last child exits successfully. Use the whole exit trace to decide whether work should continue. [Python, subprocess exit status](https://docs.python.org/3/library/subprocess.html#subprocess.CompletedProcess.returncode)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-pipit](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-pipit.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-pipit)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-pipit** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-pipit-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/pipit#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-pipit-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-pipit-starter-0.1.0.zip)
