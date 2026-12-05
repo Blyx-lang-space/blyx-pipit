@@ -19,4 +19,12 @@ fn main() {
     if args_len(pipit_bind_columns("trace_id")) != 0 { process_exit(4); }
     if at(pipit_bound_record(binding, "too short"), 0) != -1.0 { process_exit(5); }
     if at(pipit_bound_record(args_new(), ""), 0) != -1.0 { process_exit(6); }
+
+    let exported = pipit_bind_columns("﻿codes\ttotal\tbatch\ttolerance");
+    let clean = pipit_bind_columns("codes\ttotal\tbatch\ttolerance");
+    if args_len(exported) == 0 || args_join(exported, "|") != args_join(clean, "|") { process_exit(41); }
+    let marked_row = pipit_bound_record(exported, "0,3,0\t8.0\t2.0\t1.0");
+    if len(marked_row) == 0 || at(marked_row, 0) != 0.0 { process_exit(42); }
+    if args_len(pipit_bind_columns("codes\t﻿total\tbatch\ttolerance")) != 0 { process_exit(43); }
+    if args_len(pipit_bind_columns("﻿﻿codes\ttotal\tbatch\ttolerance")) != 0 { process_exit(44); }
 }
